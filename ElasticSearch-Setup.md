@@ -2,4 +2,4 @@
 2. Run `conda create -n utext`
 3. Run `source activate utext`
 4. Run `conda install elasticsearch elasticsearch-dsl` 
-    If that doesn't work, then try `conda install -c conda-forge elasticsearch elasticsearch-dsl`
+    a. If that doesn't work, then try `conda install -c conda-forge elasticsearch elasticsearch-dsl`
